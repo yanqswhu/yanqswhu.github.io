@@ -1,1 +1,198 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="cn,en"><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://yanqswhu.github.io/feed.xml" rel="self" type="application/atom+xml"/><link href="https://yanqswhu.github.io/" rel="alternate" type="text/html" hreflang="cn,en"/><updated>2026-11-06T20:26:31+00:00</updated><id>https://yanqswhu.github.io/feed.xml</id><title type="html">blank</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design. </subtitle></feed>
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://yanqswhu.top/feed.xml</id>
+  <link href="https://yanqswhu.top/feed.xml" rel="self"/>
+  <link href="https://yanqswhu.top/news/"/>
+  <title>Qingsong Yan · News</title>
+  <author><name>Qingsong Yan</name></author>
+  <updated>2026-11-07T00:00:00Z</updated>
+  <entry>
+    <id>https://yanqswhu.top/news/20261107/</id>
+    <link href="https://yanqswhu.top/news/20261107/"/>
+    <updated>2026-11-07T00:00:00Z</updated>
+    <title>I am pleased to have been involved in the work on DUET4D: Self-Corrective Coupled Guidance for Sparse-View 4D Reconstruction and AirPlayground: Benchmarking…</title>
+    <content type="html">I am pleased to have been involved in the work on &lt;a href=&quot;https://arxiv.org/abs/2610.35002&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;DUET4D: Self-Corrective Coupled Guidance for Sparse-View 4D Reconstruction&lt;/a&gt; and &lt;a href=&quot;https://arxiv.org/abs/2610.29699&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;AirPlayground: Benchmarking Aerial Navigation across Diverse Reconstructed Environments&lt;/a&gt;.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20261024/</id>
+    <link href="https://yanqswhu.top/news/20261024/"/>
+    <updated>2026-10-24T00:00:00Z</updated>
+    <title>I was invited to deliver a talk at UWA SUMMIT, titled From Gaussian Splatting to Spatial Intelligence: Scaling 3D spatial data across real-world workflows.</title>
+    <content type="html">I was invited to deliver a talk at &lt;a href=&quot;https://mp.weixin.qq.com/s?src=11&amp;amp;timestamp=1792806664&amp;amp;ver=7045&amp;amp;signature=1PLfxjbiHc0B3KdCUp0irt6u30mQgUqAqSl2Ffxok*OqoG8ESA-eRcOeiY2mtoFgyIaioIyBetflx-ZFvQt7-eVYAUMELPXkbCvUAdq8EwYKNsJ8oguDdU3j3sOdV*dr&amp;amp;new=1&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;UWA SUMMIT&lt;/a&gt;, titled &lt;em&gt;From Gaussian Splatting to Spatial Intelligence: Scaling 3D spatial data across real-world workflows&lt;/em&gt;.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20261016/</id>
+    <link href="https://yanqswhu.top/news/20261016/"/>
+    <updated>2026-10-16T00:00:00Z</updated>
+    <title>Passed the Project Management Professional (PMP) certification exam. This milestone marks a new step in my professional development, complementing my…</title>
+    <content type="html">Passed the Project Management Professional (PMP) certification exam. This milestone marks a new step in my professional development, complementing my background in 3D reconstruction and photogrammetry.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20261001/</id>
+    <link href="https://yanqswhu.top/news/20261001/"/>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <title>Contributed to the Skytopia project. It explores the relationship between 3D Gaussian Splatting and simulation.</title>
+    <content type="html">Contributed to the &lt;a href=&quot;https://eugshang.github.io/Skytopia/&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;Skytopia&lt;/a&gt; project. It explores the relationship between 3D Gaussian Splatting and simulation.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20260901/</id>
+    <link href="https://yanqswhu.top/news/20260901/"/>
+    <updated>2026-09-01T00:00:00Z</updated>
+    <title>XGRIDS has launched LCC Scan, enabling users to create spatial models directly on their smartphones and ushering in a new era of 3D.</title>
+    <content type="html">&lt;a href=&quot;https://xgrids.cn/&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;XGRIDS&lt;/a&gt; has launched &lt;a href=&quot;https://xgrids.com/portalcam/intl&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;LCC Scan&lt;/a&gt;, enabling users to create spatial models directly on their smartphones and ushering in a new era of 3D.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20260608/</id>
+    <link href="https://yanqswhu.top/news/20260608/"/>
+    <updated>2026-06-08T00:00:00Z</updated>
+    <title>I participated in the first UWA Alliance 3D Media Topic Group plenary meeting in Xi’an, where I presented ultra-large-scene 3D Gaussian reconstruction and a…</title>
+    <content type="html">I participated in the &lt;a href=&quot;https://comentropy.org.cn/2026/post/29601&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;first UWA Alliance 3D Media Topic Group plenary meeting&lt;/a&gt; in Xi’an, where I presented ultra-large-scene 3D Gaussian reconstruction and a flexible format framework that decouples coding from data organization.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20251027/</id>
+    <link href="https://yanqswhu.top/news/20251027/"/>
+    <updated>2025-10-27T00:00:00Z</updated>
+    <title>The project “Key Technologies and Applications for Efficient Reconstruction of Structured 3D Models in Complex Urban Scenes,” to which I contributed,…</title>
+    <content type="html">The project “Key Technologies and Applications for Efficient Reconstruction of Structured 3D Models in Complex Urban Scenes,” to which I contributed, received the First Prize of the 2025 &lt;a href=&quot;https://www.cagis.org.cn/Uploads/file/20251027/1761550533824144.pdf&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;Geographic Information Science and Technology Progress Award&lt;/a&gt;.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20251017/</id>
+    <link href="https://yanqswhu.top/news/20251017/"/>
+    <updated>2025-10-17T00:00:00Z</updated>
+    <title>I was invited to present “3D Spatial Intelligent Computing and Its Applications” at the first session of Season 10 of CCF CAD/CG’s Industry Expert Dialogue,…</title>
+    <content type="html">I was invited to present “3D Spatial Intelligent Computing and Its Applications” at the &lt;a href=&quot;https://mp.weixin.qq.com/s/MKBBkzH6Tv3yIJWI9jPp3Q&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;first session of Season 10 of CCF CAD/CG’s Industry Expert Dialogue&lt;/a&gt;, sharing XGRIDS’ technical exploration and application practices in 3D spatial intelligence.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20250902/</id>
+    <link href="https://yanqswhu.top/news/20250902/"/>
+    <updated>2025-09-02T00:00:00Z</updated>
+    <title>XGRIDS launched PortalCam for robust large-scale 3D Gaussian Splatting reconstruction. It makes high-quality spatial capture more accessible for real-world use.</title>
+    <content type="html">&lt;a href=&quot;https://xgrids.cn/&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;XGRIDS&lt;/a&gt; launched &lt;a href=&quot;https://www.xgrids.com/intl/portalcam&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;PortalCam&lt;/a&gt; for robust large-scale 3D Gaussian Splatting reconstruction. It makes high-quality spatial capture more accessible for real-world use.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20250901/</id>
+    <link href="https://yanqswhu.top/news/20250901/"/>
+    <updated>2025-09-01T00:00:00Z</updated>
+    <title>MeshSegNet was published in Geomatics and Spatial Information Science. The work contributes to geometry-aware 3D scene understanding.</title>
+    <content type="html">&lt;a href=&quot;https://doi.org/10.1080/10095020.2025.2541883&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;MeshSegNet&lt;/a&gt; was published in &lt;em&gt;Geomatics and Spatial Information Science&lt;/em&gt;. The work contributes to geometry-aware 3D scene understanding.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20250625/</id>
+    <link href="https://yanqswhu.top/news/20250625/"/>
+    <updated>2025-06-25T00:00:00Z</updated>
+    <title>RA-NeRF and Large-3DGS-Recon were accepted to IROS 2025. The two papers explore neural rendering and large-scale 3D reconstruction.</title>
+    <content type="html">&lt;a href=&quot;https://arxiv.org/abs/2506.15242&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;RA-NeRF&lt;/a&gt; and &lt;a href=&quot;https://arxiv.org/abs/2506.17636v1&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;Large-3DGS-Recon&lt;/a&gt; were accepted to &lt;a href=&quot;https://2025.ieee-iros.org/&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;IROS 2025&lt;/a&gt;. The two papers explore neural rendering and large-scale 3D reconstruction.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20250102/</id>
+    <link href="https://yanqswhu.top/news/20250102/"/>
+    <updated>2025-01-02T00:00:00Z</updated>
+    <title>Joined XGRIDS as a 3D Reconstruction Engineer. I contribute to spatial-intelligence products that bring research advances into practical 3D experiences.</title>
+    <content type="html">Joined &lt;a href=&quot;https://xgrids.com/&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;XGRIDS&lt;/a&gt; as a 3D Reconstruction Engineer. I contribute to spatial-intelligence products that bring research advances into practical 3D experiences.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20241231/</id>
+    <link href="https://yanqswhu.top/news/20241231/"/>
+    <updated>2024-12-31T00:00:00Z</updated>
+    <title>Graduated with a Ph.D. in Photogrammetry and Remote Sensing from Wuhan University. My doctoral thesis was Key Technologies for Geometric Reconstruction from…</title>
+    <content type="html">Graduated with a Ph.D. in Photogrammetry and Remote Sensing from Wuhan University. My doctoral thesis was &lt;em&gt;Key Technologies for Geometric Reconstruction from Multi-view Imagery&lt;/em&gt;.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20241230/</id>
+    <link href="https://yanqswhu.top/news/20241230/"/>
+    <updated>2024-12-30T00:00:00Z</updated>
+    <title>Received a Ph.D. in Photogrammetry and Remote Sensing from Wuhan University. My doctoral research focused on 3D vision and photogrammetry.</title>
+    <content type="html">Received a Ph.D. in Photogrammetry and Remote Sensing from Wuhan University. My doctoral research focused on 3D vision and photogrammetry.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20230701/</id>
+    <link href="https://yanqswhu.top/news/20230701/"/>
+    <updated>2023-07-01T00:00:00Z</updated>
+    <title>I joined the Hong Kong University of Science and Technology (Guangzhou) as a Research Assistant, working on NeRF-based pose and geometry reconstruction from…</title>
+    <content type="html">I joined the Hong Kong University of Science and Technology (Guangzhou) as a Research Assistant, working on NeRF-based pose and geometry reconstruction from sparse views.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20221011/</id>
+    <link href="https://yanqswhu.top/news/20221011/"/>
+    <updated>2022-10-11T00:00:00Z</updated>
+    <title>I contributed to the JNeRF open-source project and its algorithm-library update, and received a Tencent Open Source Talent Program task award for the Jittor…</title>
+    <content type="html">I contributed to the &lt;a href=&quot;https://github.com/Jittor/JNeRF&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;JNeRF&lt;/a&gt; open-source project and its algorithm-library update, and received a Tencent Open Source Talent Program task award for the Jittor project.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20220824/</id>
+    <link href="https://yanqswhu.top/news/20220824/"/>
+    <updated>2022-08-24T00:00:00Z</updated>
+    <title>I received the Third Prize in the Monocular Indoor Scene Depth Estimation competition at the 24th and 25th China Conference on Computer-Aided Design and…</title>
+    <content type="html">I received the Third Prize in the Monocular Indoor Scene Depth Estimation competition at the 24th and 25th China Conference on Computer-Aided Design and Computer Graphics (CCF CAD/CG).</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20220801/</id>
+    <link href="https://yanqswhu.top/news/20220801/"/>
+    <updated>2022-08-01T00:00:00Z</updated>
+    <title>I joined Hong Kong Baptist University as a remote Research Assistant, working on neural radiance field camera pose estimation and panorama depth estimation.</title>
+    <content type="html">I joined Hong Kong Baptist University as a remote Research Assistant, working on neural radiance field camera pose estimation and panorama depth estimation.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20210701/</id>
+    <link href="https://yanqswhu.top/news/20210701/"/>
+    <updated>2021-07-01T00:00:00Z</updated>
+    <title>I joined the Hong Kong University of Science and Technology as a Research Assistant, working on panorama depth estimation and multi-view stereo matching.</title>
+    <content type="html">I joined the Hong Kong University of Science and Technology as a Research Assistant, working on panorama depth estimation and multi-view stereo matching.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20190901/</id>
+    <link href="https://yanqswhu.top/news/20190901/"/>
+    <updated>2019-09-01T00:00:00Z</updated>
+    <title>Began my Ph.D. studies in Photogrammetry and Remote Sensing at the School of Geodesy and Geomatics, Wuhan University.</title>
+    <content type="html">Began my Ph.D. studies in Photogrammetry and Remote Sensing at the School of Geodesy and Geomatics, Wuhan University.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20190701/</id>
+    <link href="https://yanqswhu.top/news/20190701/"/>
+    <updated>2019-07-01T00:00:00Z</updated>
+    <title>Graduated with an M.Sc. in Photogrammetry and Remote Sensing from Wuhan University. My master’s thesis was UAV Visual Localization Based on Reference Imagery.</title>
+    <content type="html">Graduated with an M.Sc. in Photogrammetry and Remote Sensing from Wuhan University. My master’s thesis was &lt;em&gt;UAV Visual Localization Based on Reference Imagery&lt;/em&gt;.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20180825/</id>
+    <link href="https://yanqswhu.top/news/20180825/"/>
+    <updated>2018-08-25T00:00:00Z</updated>
+    <title>My team, ICU More at Wuhan University, received the Third Prize in the Smart City Technology Challenge of the 5th China Graduate Smart City Technology and…</title>
+    <content type="html">My team, ICU More at Wuhan University, received the Third Prize in the Smart City Technology Challenge of the &lt;a href=&quot;https://cpipc.acge.org.cn/sysFile/downFile.do?fileId=b8d27bbd62ed47da8cb57528d00d366a&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;5th China Graduate Smart City Technology and Creative Design Competition&lt;/a&gt; for our project, “Occlusion-Aware Open-Set Face Recognition.”</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20180601/</id>
+    <link href="https://yanqswhu.top/news/20180601/"/>
+    <updated>2018-06-01T00:00:00Z</updated>
+    <title>I interned at Beijing Momenta Technology Co., Ltd. for three months, participating in a high-precision map reconstruction project for underground parking…</title>
+    <content type="html">I interned at &lt;a href=&quot;https://www.momenta.ai/&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;Beijing Momenta Technology Co., Ltd.&lt;/a&gt; for three months, participating in a high-precision map reconstruction project for underground parking garages in low-speed scenarios. Based on semantic segmentation maps of ground lane markings, I worked on recovering the vehicle’s current pose and reconstructing lane-marking maps to support automated parking. I also researched vehicle relocalization against existing lane-marking maps to improve pose accuracy.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20170825/</id>
+    <link href="https://yanqswhu.top/news/20170825/"/>
+    <updated>2017-08-25T00:00:00Z</updated>
+    <title>My team, Freedom Alliance at Wuhan University, received the Second Prize in the Smart City Technology Challenge of the 4th China Graduate Smart City…</title>
+    <content type="html">My team, Freedom Alliance at Wuhan University, received the Second Prize in the Smart City Technology Challenge of the &lt;a href=&quot;https://cpipc.acge.org.cn/cw/contestNews/detail/1/2c9088a36270ecc3016271a149f50022?page=11&quot; rel=&quot;external nofollow noopener&quot; target=&quot;_blank&quot;&gt;4th China Graduate Smart City Technology and Creative Design Competition&lt;/a&gt; for our project, “Pose Estimation and 3D Reconstruction of UAV Single-Video Flight Scenes.”</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20160901/</id>
+    <link href="https://yanqswhu.top/news/20160901/"/>
+    <updated>2016-09-01T00:00:00Z</updated>
+    <title>Began my M.Sc. studies in Photogrammetry and Remote Sensing at the School of Geodesy and Geomatics, Wuhan University.</title>
+    <content type="html">Began my M.Sc. studies in Photogrammetry and Remote Sensing at the School of Geodesy and Geomatics, Wuhan University.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20160701/</id>
+    <link href="https://yanqswhu.top/news/20160701/"/>
+    <updated>2016-07-01T00:00:00Z</updated>
+    <title>Graduated with a B.Eng. in Geomatics Engineering from Wuhan University. My undergraduate thesis was A Study on Control-free Rapid Mosaicking of Sequential…</title>
+    <content type="html">Graduated with a B.Eng. in Geomatics Engineering from Wuhan University. My undergraduate thesis was &lt;em&gt;A Study on Control-free Rapid Mosaicking of Sequential Images&lt;/em&gt;.</content>
+  </entry>
+  <entry>
+    <id>https://yanqswhu.top/news/20120901/</id>
+    <link href="https://yanqswhu.top/news/20120901/"/>
+    <updated>2012-09-01T00:00:00Z</updated>
+    <title>Began my B.Eng. studies in Geomatics Engineering at the School of Geodesy and Geomatics, Wuhan University.</title>
+    <content type="html">Began my B.Eng. studies in Geomatics Engineering at the School of Geodesy and Geomatics, Wuhan University.</content>
+  </entry>
+</feed>

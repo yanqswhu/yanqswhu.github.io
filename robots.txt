@@ -1,1 +1,3 @@
-User-agent: * Disallow: Sitemap: https://yanqswhu.github.io/sitemap.xml
+User-agent: *
+Allow: /
+Sitemap: https://yanqswhu.top/sitemap.xml
